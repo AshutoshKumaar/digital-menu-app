@@ -7,59 +7,37 @@
     "icon": "./assets/images/icon.png",
     "scheme": "digitalmenu",
     "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "package": "com.digitalmenu.app",
-      "googleServicesFile": "./google-services.json",
+      "versionCode": 1,
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       }
     },
-    "permissions": [
-      "VIBRATE"
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ],
+      "expo-notifications"
     ],
-    "notification": {
-      "icon": "./assets/images/notification-icon.png",
-      "color": "#ffffff"
+    "owner": "ashutoshkr",
+    "runtimeVersion": "1.0.0",
+    "updates": {
+      "url": "https://u.expo.dev/35db94e6-b3a2-402b-984d-857f7d6e7461"
     },
     "extra": {
       "eas": {
-        "projectId": "e050ee44-812c-4b88-a7be-0a3b4f3e9c23"
+        "projectId": "f32782f8-297b-4618-878d-7b30e42e7ce2"
       }
-    }
-  },
-  "plugins": [
-    "expo-router",
-    [
-      "expo-splash-screen",
-      {
-        "image": "./assets/images/splash-icon.png",
-        "imageWidth": 200,
-        "resizeMode": "contain",
-        "backgroundColor": "#ffffff"
-      }
-    ],
-    [
-      "expo-notifications",
-      {
-        "icon": "./assets/images/notification-icon.png",
-        "color": "#ffffff",
-        "sounds": [
-          "./assets/sound/mysound.wav"
-        ]
-      }
-    ]
-  ],
-  "experiments": {
-    "typedRoutes": true
-  },
-  "extra": {
-    "eas": {
-      "projectId": "e050ee44-812c-4b88-a7be-0a3b4f3e9c23"
     }
   }
 }

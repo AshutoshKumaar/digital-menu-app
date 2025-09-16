@@ -48,6 +48,7 @@ export default function Login() {
       <View style={styles.container}>
         <Text style={styles.title}>Welcome Back 👋</Text>
         <Text style={styles.subtitle}>Login to continue</Text>
+        <Text style={{ color: "#888", marginBottom: 20 }}> hey this is trail </Text>
 
         {/* Email Input */}
         <View style={styles.inputWrapper}>

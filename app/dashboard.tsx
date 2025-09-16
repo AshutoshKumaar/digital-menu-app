@@ -1,3 +1,4 @@
+import { useOrderPush } from "@/hooks/useOrderPush";
 import { Ionicons } from "@expo/vector-icons"; // icons ke liye
 import { useRouter } from "expo-router";
 import { onAuthStateChanged, signOut } from "firebase/auth";
@@ -17,6 +18,7 @@ import {
 import { auth, db } from "../firebase"; // apna config import karo
 
 export default function OrdersScreen() {
+  useOrderPush(); // 
   const router = useRouter();
   const [orders, setOrders] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
